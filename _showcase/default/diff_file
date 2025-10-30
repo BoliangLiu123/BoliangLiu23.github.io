@@ -1,0 +1,15 @@
+---
+show: true
+width: 4
+date: 2019-01-10 00:01:00 +0800
+height: 350px
+group: Research experience
+images:
+- src: assets/images/photos/gsc.png
+  title: GSCs
+- src: assets/images/photos/pca.png
+  title: PCA of 3 cell lines
+- src: assets/images/photos/CCk8.png
+---
+
+{% include widgets/carousel.html id=page.id images=page.images height=page.height %}
